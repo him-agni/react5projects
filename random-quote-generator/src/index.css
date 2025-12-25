@@ -1,0 +1,55 @@
+body {
+  background-color: rgb(28, 47, 77);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Times New Roman", Times, serif;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: white;
+  width: 30vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+  padding: 10vh;
+  font-size: 3vh;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 3vh;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 1px 1px 0 #a0a0a0, 2px 2px 0 #909090, 3px 3px 0 #808080,
+    4px 4px 0 #707070, 5px 5px 0 #606060, 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+button {
+  background-color: rgb(28, 47, 77);
+  color: white;
+  padding: 1vh;
+  border-radius: 5px;
+  font-size: 2vh;
+  font-weight: 700;
+  cursor: pointer;
+  transition-duration: 0.4s;
+}
+
+button:hover {
+  background-color: #005f7a; /* Darker blue background */
+  box-shadow: 0 12px 16px 0 rgba(40, 38, 55, 0.24),
+    0 17px 50px 0 rgba(44, 42, 63, 0.19); /* Adds a shadow */
+  transform: scale(1.05);
+}
+
+.quote-container {
+  padding-top: 5vh;
+}
+
+.quote-author {
+  font-size: 2vh;
+  font-weight: 600;
+  color: grey;
+}
